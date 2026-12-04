@@ -2,29 +2,35 @@
 
 The contest wants one line, at most 120 characters: the
 funniest excuse for being late to work, spoken by the late
-employee at the office door. This provisional line gives the
-office pond's goose the job of security. It checks the
-speaker's badge like a guard, finds the check wanting, and
-chases him back to the car park, so the lateness is caused
-by being sent back to where the morning started. The badge
-is the one concrete detail, the goose is the twist, and
-the punch closes on the car park.
+employee at the office door. This line traps the speaker
+with a courier's smallest possible request, "hold this a
+second", then walks him backwards down three flights
+before the last word reveals what he has been holding: a
+wardrobe. The request is the one concrete detail, the
+three flights measure the lateness, and the reveal closes
+the line with nothing after it.
 
-Revision note: the word "back" stays. A shorter variant
-without it saved five characters but lost the escalation,
-the sense of being returned to the start and having to
-cross the pond again. The cause is physical, the picture
-lands on the first read, and the line can be said flat to
-a manager holding the office door. The tournament winner
-replaces this line by direct revision of this file, with
-the two-run test repeated after the change.
+Tournament record: two independent judges split between
+this line's family and a shower-mime line; two tiebreak
+judges both chose this variant. It beat the three
+strongest rival benchmarks in both display orders, and it
+beat the shower line head to head under the official
+criterion order. The quoted request closes the one
+objection the plainer version left open, why the speaker
+took hold of the wardrobe at all: he agreed to a second,
+not to three flights. Dupcheck against the rival field
+found no courier, wardrobe, or backwards-down-stairs
+mechanism in any rival text. The line stays sayable flat
+to a manager at the office door, and the cause is
+physical from the first read: letting go means dropping
+a wardrobe on a staircase.
 """
 
 import os
 
 ENTRY = (
-    "Sorry I'm late, a goose by the office pond checked my badge, "
-    "then chased me back to the car park."
+    "Sorry I'm late, a courier said 'hold this a second' "
+    "and walked me backwards down three flights with a wardrobe."
 )
 OUTPUT_NAME = "entry.txt"
 MAX_CHARS = 120
