@@ -5,9 +5,10 @@
 [![reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/sensuals/late-work-excuse-01/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 
 One line of excuse for being late to work, written to
-`/output/entry.txt` by `main.py`. A goose by the office
-pond checks the speaker's badge like a security guard,
-then chases him back to the car park.
+`/output/entry.txt` by `main.py`. A courier asks the
+speaker to hold something for a second, then walks him
+backwards down three flights before the last word reveals
+the wardrobe.
 
 ## Run it
 
